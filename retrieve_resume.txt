@@ -1,0 +1,19 @@
+Biodata
+
+Name: Bhushan Patil
+Country: India
+Timezone: +05:30
+
+Technical Skills:
+- Java Programming
+- Spring Boot Framework
+- SQL (Database Management)
+
+Project Experience:
+- Developed a Java Bank Application with core banking features such as deposit, withdrawal, transfer, loan application, and balance checking.
+- Used interfaces, classes, and custom exceptions with structured error handling.
+
+Professional Interests:
+- Backend Development
+- Software Engineering
+- Learning advanced Spring Boot concepts
